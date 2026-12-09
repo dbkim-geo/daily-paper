@@ -422,6 +422,15 @@
       "arxiv_id": "",
       "source": "openalex",
       "post": "2026-11-15-interpreting-core-forms-of-urban-morphology-linked-to-urban.md"
+    },
+    {
+      "date": "2026-12-10",
+      "topic": "env-planning",
+      "title": "Research on Quantitative Evaluation Technology of Ecosystem Service Function in Urban Landscape Space under Urban Renewal Context",
+      "doi": "https://doi.org/10.54254/2755-2721/2026.39635",
+      "arxiv_id": "",
+      "source": "openalex",
+      "post": "2026-12-10-research-on-quantitative-evaluation-technology-of-ecosystem.md"
     }
   ],
   "keys": [
@@ -470,6 +479,7 @@
     "doi:10.5194/amt-19-5281-2026",
     "doi:10.5194/bg-22-4291-2025",
     "doi:10.5194/bg-23-5035-2026",
+    "doi:10.54254/2755-2721/2026.39635",
     "doi:10.55845/jos-2025-1289",
     "doi:10.6093/1970-9870/11322",
     "title:0187ba0a519d131d",
@@ -518,6 +528,7 @@
     "title:ed769541953501f3",
     "title:eed2dd3c20b2ad4a",
     "title:f321c7d0a75c3fbb",
+    "title:f3ddb27ec09fb86f",
     "title:f95e701a816e0b78"
   ]
 }
