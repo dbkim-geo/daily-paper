@@ -431,6 +431,15 @@
       "arxiv_id": "",
       "source": "openalex",
       "post": "2026-12-10-research-on-quantitative-evaluation-technology-of-ecosystem.md"
+    },
+    {
+      "date": "2026-12-11",
+      "topic": "carbon-reduction",
+      "title": "Tracking Carbon Emissions: Mapping CO 2 in North Wales",
+      "doi": "https://doi.org/10.23919/jsc.2026.0007",
+      "arxiv_id": "",
+      "source": "openalex",
+      "post": "2026-12-11-tracking-carbon-emissions-mapping-co-2-in-north-wales.md"
     }
   ],
   "keys": [
@@ -472,6 +481,7 @@
     "doi:10.17645/pag.12268",
     "doi:10.17645/up.12067",
     "doi:10.17645/up.8562",
+    "doi:10.23919/jsc.2026.0007",
     "doi:10.25034/ijcua.2026.v10n2-5",
     "doi:10.38027/smart.v3n1-10",
     "doi:10.3897/mbmg.10.199829",
@@ -501,6 +511,7 @@
     "title:5c4b2e478953917d",
     "title:65d9a303c6573c79",
     "title:70c040a62db1f129",
+    "title:72f079e79eb1e4be",
     "title:7d9628b7fe8699dd",
     "title:7e782d690a87fdff",
     "title:8030325dd363196d",
