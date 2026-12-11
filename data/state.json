@@ -440,6 +440,15 @@
       "arxiv_id": "",
       "source": "openalex",
       "post": "2026-12-11-tracking-carbon-emissions-mapping-co-2-in-north-wales.md"
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "urban-planning",
+      "title": "Evaluating the Performance of SDGSAT-1 GLI Data in Urban Built-Up Area Extraction From the Perspective of Urban Morphology and City Scale: A Case Study of 15 Cities in China",
+      "doi": "https://doi.org/10.1109/jstars.2025.3584449",
+      "arxiv_id": "",
+      "source": "openalex",
+      "post": "2026-12-12-evaluating-the-performance-of-sdgsat-1-gli-data-in-urban.md"
     }
   ],
   "keys": [
@@ -470,6 +479,7 @@
     "doi:10.1088/1748-9326/ad9035",
     "doi:10.1088/2634-4505/ae5e04",
     "doi:10.1093/inteam/vjag145",
+    "doi:10.1109/jstars.2025.3584449",
     "doi:10.1111/acv.70094",
     "doi:10.1111/cobi.70371",
     "doi:10.1186/s12913-026-15444-8",
@@ -516,6 +526,7 @@
     "title:7e782d690a87fdff",
     "title:8030325dd363196d",
     "title:8b353d6026d9a3ff",
+    "title:8ba36d5d5076774f",
     "title:8e4f62cacdc62a3c",
     "title:96fe907584768adb",
     "title:9ad1b910184f271f",
