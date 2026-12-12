@@ -449,6 +449,15 @@
       "arxiv_id": "",
       "source": "openalex",
       "post": "2026-12-12-evaluating-the-performance-of-sdgsat-1-gli-data-in-urban.md"
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "env-planning",
+      "title": "Testing the drought and heat risk assessment framework for ecosystem Services of Urban Green Infrastructure",
+      "doi": "https://doi.org/10.1016/j.cacint.2026.100448",
+      "arxiv_id": "",
+      "source": "openalex",
+      "post": "2026-12-13-testing-the-drought-and-heat-risk-assessment-framework-for.md"
     }
   ],
   "keys": [
@@ -459,6 +468,7 @@
     "doi:10.1002/ece3.70811",
     "doi:10.1007/s00484-026-03172-x",
     "doi:10.1007/s42484-026-00429-x",
+    "doi:10.1016/j.cacint.2026.100448",
     "doi:10.1016/j.cities.2024.105458",
     "doi:10.1016/j.compenvurbsys.2025.102267",
     "doi:10.1016/j.ecolind.2024.112900",
@@ -537,6 +547,7 @@
     "title:bcbb837e03f3a588",
     "title:c1daf4b316b833ec",
     "title:c43b9053294c070f",
+    "title:d0d3f68a86838d88",
     "title:d4ab9488c7d0507e",
     "title:df087458f426f654",
     "title:e163731e34fd7154",
