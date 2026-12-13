@@ -458,6 +458,15 @@
       "arxiv_id": "",
       "source": "openalex",
       "post": "2026-12-13-testing-the-drought-and-heat-risk-assessment-framework-for.md"
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "urban-planning",
+      "title": "Predicting urban vitality and pedestrian road safety in urban areas based on machine learning",
+      "doi": "https://doi.org/10.1016/j.cities.2025.106193",
+      "arxiv_id": "",
+      "source": "openalex",
+      "post": "2026-12-14-predicting-urban-vitality-and-pedestrian-road-safety-in.md"
     }
   ],
   "keys": [
@@ -470,6 +479,7 @@
     "doi:10.1007/s42484-026-00429-x",
     "doi:10.1016/j.cacint.2026.100448",
     "doi:10.1016/j.cities.2024.105458",
+    "doi:10.1016/j.cities.2025.106193",
     "doi:10.1016/j.compenvurbsys.2025.102267",
     "doi:10.1016/j.ecolind.2024.112900",
     "doi:10.1016/j.energy.2025.135452",
@@ -547,6 +557,7 @@
     "title:bcbb837e03f3a588",
     "title:c1daf4b316b833ec",
     "title:c43b9053294c070f",
+    "title:cdc8d637abcbc60c",
     "title:d0d3f68a86838d88",
     "title:d4ab9488c7d0507e",
     "title:df087458f426f654",
