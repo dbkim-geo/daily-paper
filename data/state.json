@@ -467,6 +467,15 @@
       "arxiv_id": "",
       "source": "openalex",
       "post": "2026-12-14-predicting-urban-vitality-and-pedestrian-road-safety-in.md"
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "carbon-reduction",
+      "title": "Spatially explicit assessment of carbon storage and sequestration in forest ecosystems",
+      "doi": "https://doi.org/10.1016/j.rsase.2025.101544",
+      "arxiv_id": "",
+      "source": "openalex",
+      "post": "2026-12-15-spatially-explicit-assessment-of-carbon-storage-and.md"
     }
   ],
   "keys": [
@@ -487,6 +496,7 @@
     "doi:10.1016/j.erss.2026.104895",
     "doi:10.1016/j.jenvman.2026.130651",
     "doi:10.1016/j.landurbplan.2025.105338",
+    "doi:10.1016/j.rsase.2025.101544",
     "doi:10.1016/j.trip.2025.101823",
     "doi:10.1017/sus.2025.10009",
     "doi:10.1021/acs.est.5c15215",
@@ -568,6 +578,7 @@
     "title:e7e1093f182cb676",
     "title:e9605a2cdecc30cf",
     "title:ea2ff702b183f1a8",
+    "title:eafc78b7f5865ac2",
     "title:ebb8fa60ef2e27af",
     "title:ed769541953501f3",
     "title:eed2dd3c20b2ad4a",
